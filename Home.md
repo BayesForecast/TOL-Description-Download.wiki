@@ -13,7 +13,7 @@ TOL’s fundamental characteristics:
 
 •	Auto-evaluable: Allows evaluating TOL code inside TOL code. This makes possible the creation of parameterized TOL programs. The user must take into account that the expressions evaluated this way have to be analyzed by the parser.
 
-•	Oriented to objects: Even though it isn’t a language purely oriented to objects, it use the concepts of classes with multiple heritage. 
+•	Oriented to objects: Even though it isn’t a language purely oriented to objects, it uses the concepts of classes with multiple heritage. 
 
 ## Installation
 To install the TOL’s interpreters you must download the installation program from https://www.tol-project.org/wiki/DownloadTol. In this site you’ll find a table with the available versions to install TOL.
